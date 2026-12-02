@@ -1,0 +1,19 @@
+[
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/econometrics.html",
+      "/projects/econ_machine_learning.html",
+      "/projects/llm_agent_game.html",
+      "/projects/trivia_agent.html",
+      "/projects/ai-chatbot.html",
+      "/projects/skin-cancer.html",
+      "/projects/ufo-politics.html",
+      "/projects/ctr.html",
+      "/projects/alcohol-oxytocin.html",
+      "/projects/capm-ff3.html",
+      "/projects/cigarettes-panel.html",
+      "/projects/gdp-macro.html"
+    ]
+  }
+]

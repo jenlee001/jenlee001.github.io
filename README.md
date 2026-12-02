@@ -1,6 +1,6 @@
 # Personal Website
 
-Personal portfolio and CV built with [Quarto](https://quarto.org/). Hosted at **(https://jenlee001.github.io/)**.
+Personal portfolio and CV built with [Quarto](https://quarto.org/). Hosted at **([https://jenlee001.github.io/](https://jenlee001.github.io/index))**.
 
 Adapted from the Quarto personal website template by [Manuela Lozano](https://github.com/malozano1-ux/personal-website).
 

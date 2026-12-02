@@ -1,0 +1,68 @@
+---
+title: "Contact"
+---
+
+::: contact-hero
+# Let's Work Together
+
+I'm always interested in discussing **Data Analytics, Product Management, Analytics, and Applied AI** opportunities.
+
+Whether you're hiring or simply want to connect, I'd be happy to hear from you.
+:::
+
+## Information
+
+::::::: contact-grid
+::: contact-card
+### 📧 Email
+
+[Email Me →](mailto:jlee04@g.ucla.edu)
+:::
+
+::: contact-card
+### 💼 LinkedIn
+
+[Visit my LinkedIn →](https://www.linkedin.com/in/jennica-lee-aa99212ba)
+:::
+
+::: contact-card
+### 💻 GitHub
+
+[View my GitHub →](https://github.com/jenlee001)
+:::
+
+::: contact-card
+### 📄 Resume
+
+[Download Resume](cv.pdf)
+:::
+:::::::
+
+## Current Interests
+
+::: interest-pills
+Data Analytics
+
+Data Science
+
+Data Product Management
+
+Business Intelligence
+:::
+
+::: availability-box
+### 🚀 Currently Open to Opportunities
+
+I'm actively looking for **full-time or associate roles** in:
+
+- Data Analytics
+- Product Management
+- Business Intelligence
+
+### 📍 Current Location
+
+- Los Angeles, CA
+- ✈️ Open to relocation
+
+### 💼 Available for full-time roles
+:::
